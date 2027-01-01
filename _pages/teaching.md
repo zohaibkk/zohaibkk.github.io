@@ -2,11 +2,18 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Materials for courses you taught. Replace this text with your description.
+description: Undergraduate teaching in programming, embedded systems and machine learning.
 nav: true
-nav_order: 6
+nav_order: 3
 ---
 
-For now, this page is assumed to be a static description of your courses. You can convert it to a collection similar to `_projects/` so that you can have a dedicated page for each course.
+## Visiting Faculty Member
 
-Organize your courses by years, topics, or universities, however you like!
+**National University of Modern Languages (NUML), Hyderabad**<br>
+_Feb 2025 – Present_
+
+I teach undergraduate classes of up to 60 students.
+
+- **Subjects:** programming, embedded systems and machine learning
+- **Practical work:** exercises in Python and embedded C
+- **Student projects:** guidance on projects in AI and IoT

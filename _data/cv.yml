@@ -3,111 +3,133 @@
   contents:
     - name: Full Name
       value: Zohaib Ahmad
-    - name: Date of Birth
-      value: 2nd March 1993
+    - name: Location
+      value: Hyderabad, Sindh, Pakistan
+    - name: Email
+      value: researcher.zohaibkk@gmail.com
     - name: Languages
       value: English, Urdu
+
+- title: Research Interests
+  type: list
+  contents:
+    - AI-based railway condition monitoring
+    - Computer vision for defect detection and segmentation
+    - Medical image analysis
+    - Real-time and edge AI
+    - Sensor-data analysis and predictive maintenance
+    - Time-series forecasting
 
 - title: Education
   type: time_table
   contents:
     - title: Master of Engineering in Information Technology
-      institution: Mehran University of Engineering and Technology, Jamshoro, Sindh, Pakistan
-      year: 2022
+      institution: Mehran University of Engineering and Technology, Jamshoro, Pakistan
+      year: 2020 – 2024
       description:
-        - Thesis: Deep feature learning and classification of remote sensing images.
+        - "CGPA: 3.7/4.0"
+        - "Thesis: Developed SSJFN, an LSTM-based deep feature-learning framework for hyperspectral image classification with dimensionality reduction, evaluated on benchmark datasets."
     - title: Bachelor of Engineering in Electronic Engineering
-      institution: Mehran University of Engineering and Technology, Jamshoro, Sindh, Pakistan
-      year: 2018
+      institution: Mehran University of Engineering and Technology, Jamshoro, Pakistan
+      year: 2015 – 2019
       description:
-        - Thesis: IoT-Based Toll Collection System using RFID and Arduino.
-    - title: FSC Pre-Engineering
-      institution: Govt. City College Hyderabad
-      year: 2013
-    - title: SSC Science
-      institution: Islamabad Model College for Boys F-11/1, Islamabad
-      year: 2011
+        - "Final-year project: IoT-based automated toll-collection system using Arduino, RFID, C# and SQL Server."
 
 - title: Experience
   type: time_table
   contents:
     - title: Research Associate
-      institution: National Center for Robotic and Automation - Condition Monitoring System (NCRA-CMS) Lab
+      institution: National Center of Robotics & Automation, Condition Monitoring System Lab, MUET
       year: 2024 – Present
+      description:
+        - Develop DeepLabV3-based semantic segmentation for railway wheelset defect detection on an open-source laser-image dataset, published at IEEE GCWOT 2026.
+        - Built a custom wheel-rotation test rig (Varvel gearbox, Yaskawa AC servo motor, VFD) and developed monochrome-vision wheel-tread defect detection with YOLOv8n-seg on it, submitted as a Springer book chapter.
+        - "Build and curate inspection datasets end to end: image collection, annotation, preprocessing and quality checks."
+        - Develop data-processing workflows and prototype systems that support railway condition monitoring and predictive maintenance.
+        - Write research manuscripts on computer vision, semantic segmentation and time-series forecasting.
+    - title: Visiting Faculty Member
+      institution: National University of Modern Languages, Hyderabad, Pakistan
+      year: 2025 – Present
+      description:
+        - Teach programming, embedded systems and machine learning to undergraduate classes of up to 60 students.
+        - Develop practical exercises in Python and embedded C, and guide student projects in AI and IoT.
     - title: Data Annotator
-      institution: Data Vision
+      institution: DATAVISION, Lahore, Pakistan
       year: 2023 – 2024
-    - title: Computer Science Teacher
-      institution: SST Public School Rashidabad
-      year: 2022 – 2023
-    - title: DT Engineer
+      description:
+        - Annotated image and video datasets using Darwin V7, and worked with machine-learning engineers to improve annotation quality and consistency.
+    - title: Drive Test Engineer
       institution: SCT Global, Lahore, Pakistan
       year: 2018 – 2019
+      description:
+        - Conducted 2G/3G/4G network tests using NEMO and TEMS, and analysed radio-frequency data to identify coverage gaps.
 
-- title: Internships
+- title: Publications
   type: time_table
   contents:
-    - title: Data Science & Business Analytics
-      institution: TSF Graduate Rotational Internship Program
-    - title: Data Analyst
-      institution: MeriSKILL
-    - title: Six Month AI and Data Science Mentorship Program
-      institution: Codianic
-
-- title: Research Publications
-  type: time_table
-  contents:
-    - title: Alex net-based speech emotion recognition using 3D mel-spectrograms
-      institution: International Journal of Information Science and Technology
+    - title: Semantic Segmentation Using DeepLabV3 for Wheelset Laser Image Defect Detection
+      institution: IEEE Global Conference on Wireless and Optical Technologies (GCWOT)
+      year: 2026
+      description:
+        - First author. <a href="https://doi.org/10.1109/GCWOT69191.2026.11499531">Read the paper</a>
+    - title: "Flame Sight: A Deep Learning Framework, YOLOv8, Based on Deep Learning to Find Forest Fire"
+      institution: IEEE Global Conference on Wireless and Optical Technologies (GCWOT)
+      year: 2026
+      description:
+        - Co-author. <a href="https://doi.org/10.1109/GCWOT69191.2026.11499503">Read the paper</a>
+    - title: "YOLO-Scan: A Real-Time Deep Learning Framework for Brain Tumor Detection in MRI"
+      institution: Mehran University Research Journal of Engineering and Technology
+      year: 2026
+      description:
+        - Co-author. <a href="https://doi.org/10.22581/0545">Read the paper</a>
+    - title: Advanced Monochrome Vision and YOLOv8n-seg for Real-Time Railway Wheel Tread Defect Detection
+      institution: Book chapter, submitted to Springer
+      year: Submitted
+    - title: Alex Net-Based Speech Emotion Recognition Using 3D Mel-Spectrograms
+      institution: International Journal of Innovations in Science and Technology
       year: 2024
       description:
-        - URL: [http://www.ijist.org](http://www.ijist.org)
-    - title: Sparse deep learning & hyper spectral image classification
+        - Co-author. <a href="https://journal.50sea.com/index.php/IJIST/article/view/736">Read the paper</a>
+    - title: Sparse Deep Learning and Hyperspectral Image Classification
       institution: Engineering Science and Technology International Research Journal
       year: 2023
       description:
-        - URL: [http://www.estirj.org](http://www.estirj.org)
-    - title: Deep feature learning and classification of remote sensing images
+        - Co-author.
+    - title: Deep Feature Learning and Classification of Remote Sensing Images
       institution: UMT Artificial Intelligence Review
       year: 2022
       description:
-        - DOI: 10.32350.umt-air.21.04
+        - First author. <a href="https://journals.umt.edu.pk/index.php/UMT-AIR/article/view/3301">Read the paper</a>
 
 - title: Technical Skills
-  type: list
+  type: map
   contents:
-    - Languages: Python, C++, C, Embedded C
-    - Platforms/Tools: TensorFlow, Keras, PyTorch, OpenCV, Scikit-Image, Scikit-Learn, Darwin V7
-    - Databases: MySQL
-    - Other: Academic research, teaching, training, consultation, typesetting, publishing
+    - name: Programming
+      value: Python, C/C++, MATLAB, R, SQL
+    - name: Machine learning
+      value: PyTorch, TensorFlow, Keras, scikit-learn; CNNs, LSTMs, semantic segmentation, knowledge distillation
+    - name: Computer vision
+      value: OpenCV, image preprocessing, annotation (Darwin V7, Roboflow), dataset preparation, model evaluation
+    - name: Data analysis
+      value: NumPy, Pandas, SciPy, Matplotlib; time-series analysis
+    - name: Sensors and IoT
+      value: ESP32, ESP8266, Arduino, RFID, SEN55; sensor-station design, edge firmware
+    - name: Tools
+      value: Linux, Git, Roboflow, cloud data logging
 
-- title: Certifications
-  type: list
-  contents:
-    - AI and Data Science Mentorship Program (Codanics)
-    - Google IT Support Specialization (Coursera)
-    - HCIA Router & Switching (Huawei)
-    - Introduction to IoT (Cisco)
-    - Python (Kaggle)
-
-- title: Honors and Awards
+- title: Honours and Awards
   type: time_table
   contents:
-    - year: 2022
-      items:
-        - QS World Merit Award: SDG 3 (Good Health and Well-being)
-        - QS World Merit Award: SDG 4 (Quality Education)
-    - year: 2018
-      items:
-        - Laptop Merit Award (Government of Pakistan)
-    - year: 2020
-      items:
-        - National Finalist Huawei ICT Competition Middle East
+    - title: "QS World Merit Award: Most Impactful Member for SDG 3 and SDG 4"
+      year: 2022
+    - title: National Finalist, Huawei ICT Competition Middle East
+      year: 2020
 
-- title: Community Involvement
+- title: Professional Development
   type: list
   contents:
-    - Blood Drive, Save Lives
-    - SDG 4: Quality Education
-    - Teachers Workshop
-    - Freelancers Workshop
+    - Deep Learning Specialization, Coursera/deeplearning.ai
+    - AI for Medicine Specialization, Coursera/deeplearning.ai
+    - Generative AI Application Developer Certificate, Pakistan Engineering Council
+    - AI and Data Science Mentorship Program, Codanics (six months)
+    - "Erasmus+ Climate and IoT Training: six workshops on sensor networks, climate data analysis and AI applications"
