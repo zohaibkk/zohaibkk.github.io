@@ -194,9 +194,7 @@ exclude:
   - _pages/dropdown.md
   - _pages/news.md
   - _pages/profiles.md
-  - _pages/projects.md
   - _pages/repositories.md
-  - _pages/teaching.md
   - assets/audio/
   - assets/bibliography/
   - assets/html/
